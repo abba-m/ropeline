@@ -1,0 +1,7 @@
+[package]
+name = "ropeline-pontis"
+description = "The visual layer (bridge) that brings the editor to life with clarity and light."
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
