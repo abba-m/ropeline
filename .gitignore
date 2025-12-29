@@ -1,0 +1,24 @@
+# Rust / Cargo
+# Ignore build output in the workspace root and any member crates.
+/target/
+**/target/
+
+# Rust tooling
+*.rs.bk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+
+# Env files (often contain secrets)
+.env
+.env.*
